@@ -1,0 +1,26 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python tooling
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+.coverage
+htmlcov/
+
+# Local database files and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Frontend build artifacts (for future dashboard work)
+node_modules/
+dist/
